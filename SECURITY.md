@@ -9,7 +9,7 @@ Only the latest release on the `main` branch receives security fixes.
 Please **do not open a public issue** for security problems.
 
 Use GitHub's private reporting instead: go to the repository's **Security** tab -> **Report a vulnerability**
-(<https://github.com/Neel217/chees-analyzer/security/advisories/new>). Include what you found, steps to reproduce, and the affected version or commit.
+(<https://github.com/Neel217/chess-analyzer/security/advisories/new>). Include what you found, steps to reproduce, and the affected version or commit.
 
 You can expect an acknowledgement within a few days. Once a fix is available it will be released and credited to you if you wish.
 

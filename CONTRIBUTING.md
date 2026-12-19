@@ -7,8 +7,8 @@ Thanks for helping improve Chess Coach! Bug reports, ideas, lessons/puzzles and 
 Requirements: **Node.js 20.19+ or 22.12+** and npm.
 
 ```bash
-git clone https://github.com/Neel217/chees-analyzer.git
-cd chees-analyzer
+git clone https://github.com/Neel217/chess-analyzer.git
+cd chess-analyzer
 npm install        # also copies the Stockfish engine into public/engine/
 npm run dev        # API on :3000 + Vite on http://localhost:5173
 ```
