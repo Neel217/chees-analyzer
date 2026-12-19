@@ -5,6 +5,10 @@ updates:
     schedule:
       interval: weekly
     open-pull-requests-limit: 5
+    ignore:
+      # Major bumps (Express, Helmet, Stockfish, ...) are done by hand, with tests.
+      - dependency-name: "*"
+        update-types: ["version-update:semver-major"]
     groups:
       react:
         patterns: ["react", "react-dom", "react-router-dom", "@vitejs/plugin-react"]
@@ -18,3 +22,7 @@ updates:
     directory: /
     schedule:
       interval: weekly
+    ignore:
+      # Stay on the current LTS Node line; bump it deliberately.
+      - dependency-name: "node"
+        update-types: ["version-update:semver-major"]
