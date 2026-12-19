@@ -1,0 +1,14 @@
+# Normalise line endings so Windows and Linux contributors (and Docker/CI) agree.
+* text=auto eol=lf
+
+# Binary assets
+*.wasm binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.ico binary
+*.woff2 binary
+
+# Generated data: keep out of diffs / language stats
+src/data/openings.json linguist-generated=true
+package-lock.json linguist-generated=true

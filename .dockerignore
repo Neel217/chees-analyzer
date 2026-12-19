@@ -1,0 +1,16 @@
+node_modules
+dist
+public/engine
+.git
+.github
+tests
+README.md
+.env*
+Dockerfile
+.dockerignore
+docs
+.editorconfig
+.gitattributes
+CONTRIBUTING.md
+SECURITY.md
+CODE_OF_CONDUCT.md

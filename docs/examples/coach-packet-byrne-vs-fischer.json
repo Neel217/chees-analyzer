@@ -1,0 +1,386 @@
+{
+  "schema": "chess-coach-packet/1",
+  "generatedAt": "2026-12-18T12:54:35.821Z",
+  "engine": {
+    "name": "Stockfish 17.1 Lite WASM · single-threaded WASM ×4",
+    "depth": 16
+  },
+  "game": {
+    "title": "Byrne vs Fischer",
+    "source": "pgn",
+    "event": "Rosenwald Memorial",
+    "date": "1956.10.17",
+    "result": "0-1",
+    "opening": {
+      "eco": "E61",
+      "name": "King's Indian Defense"
+    },
+    "startFen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+    "totalPlies": 82,
+    "pgn": "1. Nf3 Nf6 2. c4 g6 3. Nc3 Bg7 4. d4 O-O 5. Bf4 d5 6. Qb3 dxc4 7. Qxc4 c6 8. e4 Nbd7 9. Rd1 Nb6 10. Qc5 Bg4 11. Bg5 Na4 12. Qa3 Nxc3 13. bxc3 Nxe4 14. Bxe7 Qb6 15. Bc4 Nxc3 16. Bc5 Rfe8+ 17. Kf1 Be6 18. Bxb6 Bxc4+ 19. Kg1 Ne2+ 20. Kf1 Nxd4+ 21. Kg1 Ne2+ 22. Kf1 Nc3+ 23. Kg1 axb6 24. Qb4 Ra4 25. Qxb6 Nxd1 26. h3 Rxa2 27. Kh2 Nxf2 28. Re1 Rxe1 29. Qd8+ Bf8 30. Nxe1 Bd5 31. Nf3 Ne4 32. Qb8 b5 33. h4 h5 34. Ne5 Kg7 35. Kg1 Bc5+ 36. Kf1 Ng3+ 37. Ke1 Bb4+ 38. Kd1 Bb3+ 39. Kc1 Ne2+ 40. Kb1 Nc3+ 41. Kc1 Rc2#"
+  },
+  "perspective": "Black",
+  "players": {
+    "white": {
+      "name": "Donald Byrne",
+      "rating": null,
+      "accuracy": 93.3,
+      "estimatedElo": 2210,
+      "averageCentipawnLoss": 32,
+      "counts": {
+        "brilliant": 0,
+        "great": 0,
+        "book": 4,
+        "best": 24,
+        "good": 11,
+        "inaccuracy": 0,
+        "mistake": 2,
+        "blunder": 0,
+        "missed": 0
+      },
+      "phaseAccuracy": {
+        "opening": 95.5,
+        "middlegame": 93.2,
+        "endgame": 96.3
+      },
+      "leftBookAt": {
+        "ply": 9,
+        "move": "Bf4",
+        "theoryContinued": [
+          "e3",
+          "g3"
+        ]
+      }
+    },
+    "black": {
+      "name": "Robert James Fischer",
+      "rating": null,
+      "accuracy": 97.6,
+      "estimatedElo": 2720,
+      "averageCentipawnLoss": 12,
+      "counts": {
+        "brilliant": 0,
+        "great": 2,
+        "book": 4,
+        "best": 26,
+        "good": 9,
+        "inaccuracy": 0,
+        "mistake": 0,
+        "blunder": 0,
+        "missed": 0
+      },
+      "phaseAccuracy": {
+        "opening": 94.1,
+        "middlegame": 98.9,
+        "endgame": 99
+      },
+      "leftBookAt": null
+    }
+  },
+  "winPercentByPly": [
+    54,
+    52,
+    53,
+    52,
+    54,
+    53,
+    54,
+    54,
+    55,
+    52,
+    51,
+    47,
+    52,
+    52,
+    52,
+    52,
+    56,
+    54,
+    58,
+    54,
+    55,
+    39,
+    33,
+    33,
+    36,
+    33,
+    33,
+    32,
+    39,
+    33,
+    34,
+    34,
+    34,
+    31,
+    31,
+    18,
+    17,
+    20,
+    19,
+    13,
+    15,
+    16,
+    13,
+    14,
+    15,
+    13,
+    15,
+    14,
+    16,
+    15,
+    13,
+    10,
+    11,
+    10,
+    9,
+    10,
+    9,
+    11,
+    9,
+    10,
+    9,
+    8,
+    8,
+    8,
+    9,
+    8,
+    7,
+    6,
+    5,
+    2,
+    4,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "criticalMoments": [
+    {
+      "ply": 9,
+      "moveNumber": 5,
+      "side": "White",
+      "isUserMove": false,
+      "phase": "opening",
+      "played": "Bf4",
+      "classification": "Good",
+      "winProbability": {
+        "before": 54.6,
+        "after": 51.6
+      },
+      "evalAfter": "+0.17",
+      "bestMove": "e4",
+      "bestEval": "+0.50",
+      "bestLine": [
+        "e4",
+        "d6",
+        "Be2",
+        "e5",
+        "d5",
+        "a5"
+      ],
+      "whyBestWorks": "e4 was the move (+0.50) - it keeps everything protected and holds the balance. The idea: e4 d6 Be2 e5.",
+      "opponentReplyThatPunishes": null,
+      "leftOpeningBook": true,
+      "fenBefore": "rnbq1rk1/ppppppbp/5np1/8/2PP4/2N2N2/PP2PPPP/R1BQKB1R w KQ - 1 5",
+      "engineTopLines": [
+        {
+          "eval": "+0.50",
+          "line": "e2e4 d7d6 f1e2 e7e5 d4d5 a7a5"
+        },
+        {
+          "eval": "+0.29",
+          "line": "c1g5 h7h6 g5h4 g6g5 h4g3 d7d5"
+        },
+        {
+          "eval": "+0.29",
+          "line": "d4d5 f8e8 e2e4 e7e6 f1e2 d7d6"
+        }
+      ],
+      "coachComment": "Bf4 is a good, solid move. This is where your opponent leaves the book of the King's Indian Defense - theory continues with e3 or g3. It develops the bishop toward the centre. e4 was slightly more precise (+0.50). The position is about equal. (+0.17)"
+    },
+    {
+      "ply": 21,
+      "moveNumber": 11,
+      "side": "White",
+      "isUserMove": false,
+      "phase": "middlegame",
+      "played": "Bg5",
+      "classification": "Mistake",
+      "winProbability": {
+        "before": 54.9,
+        "after": 39.2
+      },
+      "evalAfter": "-1.19",
+      "bestMove": "Be2",
+      "bestEval": "+0.53",
+      "bestLine": [
+        "Be2",
+        "Bxf3",
+        "Bxf3",
+        "Nfd7",
+        "Qa3",
+        "e5"
+      ],
+      "whyBestWorks": "Be2 was the move (+0.53) - it keeps everything protected and holds the balance. The idea: Be2 Bxf3 Bxf3 Nfd7.",
+      "opponentReplyThatPunishes": "Na4",
+      "patterns": [
+        "Positional / strategic slips"
+      ],
+      "fenBefore": "r2q1rk1/pp2ppbp/1np2np1/2Q5/3PPBb1/2N2N2/PP3PPP/3RKB1R w K - 5 11",
+      "engineTopLines": [
+        {
+          "eval": "+0.53",
+          "line": "f1e2 g4f3 e2f3 f6d7 c5a3 e7e5"
+        },
+        {
+          "eval": "+0.22",
+          "line": "f4e3 g4f3 g2f3 f6h5 a2a4 d8c7"
+        },
+        {
+          "eval": "+0.02",
+          "line": "a2a4 f6h5 f4e3 g4f3 g2f3 e7e6"
+        }
+      ],
+      "coachComment": "That's a mistake. Bg5 hands over 16% of the win probability. Be2 was the move (+0.53) - it keeps everything protected and holds the balance. The idea: Be2 Bxf3 Bxf3 Nfd7. Black is slightly better. (-1.19)"
+    },
+    {
+      "ply": 34,
+      "moveNumber": 17,
+      "side": "Black",
+      "isUserMove": true,
+      "phase": "middlegame",
+      "played": "Be6",
+      "classification": "Great",
+      "winProbability": {
+        "before": 69.3,
+        "after": 69.3
+      },
+      "evalAfter": "-2.11",
+      "bestMove": "Be6",
+      "bestEval": "-2.21",
+      "bestLine": [
+        "Be6",
+        "Qxc3",
+        "Qxc5",
+        "dxc5",
+        "Bxc3",
+        "Bxe6"
+      ],
+      "whyBestWorks": null,
+      "opponentReplyThatPunishes": null,
+      "fenBefore": "r3r1k1/pp3pbp/1qp3p1/2B5/2BP2b1/Q1n2N2/P4PPP/3R1K1R b - - 3 17",
+      "engineTopLines": [
+        {
+          "eval": "-2.21",
+          "line": "g4e6 a3c3 b6c5 d4c5 g7c3 c4e6"
+        },
+        {
+          "eval": "+0.96",
+          "line": "c3b5 c4f7 g8h8 c5b6 b5a3 f7e8"
+        },
+        {
+          "eval": "+1.30",
+          "line": "b6c5 a3c5 g4f3 d1c1 c3e4 c5b4"
+        }
+      ],
+      "coachComment": "Nice find - Be6 is critical here; Nb5 would have sunk to 41%. It attacks your opponent's undefended bishop on c4. Just watch out: it ignores the threat to your queen on b6. Black is clearly better. (-2.11)"
+    },
+    {
+      "ply": 35,
+      "moveNumber": 18,
+      "side": "White",
+      "isUserMove": false,
+      "phase": "middlegame",
+      "played": "Bxb6",
+      "classification": "Mistake",
+      "winProbability": {
+        "before": 31.5,
+        "after": 17.9
+      },
+      "evalAfter": "-4.14",
+      "bestMove": "Qxc3",
+      "bestEval": "-2.11",
+      "bestLine": [
+        "Qxc3",
+        "Qxc5",
+        "dxc5",
+        "Bxc3",
+        "Bxe6",
+        "Rxe6"
+      ],
+      "whyBestWorks": "Qxc3 was the move: it grabs the loose knight on c3, and defends the rook on d1. The idea: Qxc3 Qxc5 dxc5 Bxc3.",
+      "opponentReplyThatPunishes": "Bxc4+",
+      "patterns": [
+        "Leaving pieces hanging",
+        "Missing free material"
+      ],
+      "fenBefore": "r3r1k1/pp3pbp/1qp1b1p1/2B5/2BP4/Q1n2N2/P4PPP/3R1K1R w - - 4 18",
+      "engineTopLines": [
+        {
+          "eval": "-2.11",
+          "line": "a3c3 b6c5 d4c5 g7c3 c4e6 e8e6"
+        },
+        {
+          "eval": "-2.88",
+          "line": "f3e5 c3b5 a3c1 b6a6 h2h4 a8d8"
+        },
+        {
+          "eval": "-3.06",
+          "line": "c4e2 c3b5 c5b6 b5a3 b6c5 a3c4"
+        }
+      ],
+      "coachComment": "That's a mistake. Bxb6 hands over 14% of the win probability. It ignores the threat to your opponent's rook on d1, and you can simply play Bxc4+, winning the bishop. Qxc3 was the move: it grabs the loose knight on c3, and defends the rook on d1. The idea: Qxc3 Qxc5 dxc5 Bxc3. Black is winning. (-4.14)"
+    },
+    {
+      "ply": 38,
+      "moveNumber": 19,
+      "side": "Black",
+      "isUserMove": true,
+      "phase": "middlegame",
+      "played": "Ne2+",
+      "classification": "Great",
+      "winProbability": {
+        "before": 79.9,
+        "after": 79.9
+      },
+      "evalAfter": "-3.91",
+      "bestMove": "Ne2+",
+      "bestEval": "-3.74",
+      "bestLine": [
+        "Ne2+",
+        "Kf1",
+        "Nxd4+",
+        "Kg1",
+        "Ne2+",
+        "Kf1"
+      ],
+      "whyBestWorks": null,
+      "opponentReplyThatPunishes": null,
+      "fenBefore": "r3r1k1/pp3pbp/1Bp3p1/8/2bP4/Q1n2N2/P4PPP/3R2KR b - - 1 19",
+      "engineTopLines": [
+        {
+          "eval": "-3.74",
+          "line": "c3e2 g1f1 e2d4 f1g1 d4e2 g1f1"
+        },
+        {
+          "eval": "-0.75",
+          "line": "c3d1 a3c1 a7b6 c1c4 a8a3 h2h4"
+        },
+        {
+          "eval": "+1.12",
+          "line": "g7d4 f3d4 c3d1 b6a5 a8d8 d4f3"
+        }
+      ],
+      "coachComment": "Ne2+ - exactly right. Most other moves let the advantage slip. It rescues the knight from the attack. It also gives check. Black is winning. (-3.91)"
+    }
+  ],
+  "howToUse": "Win probabilities use the Lichess logistic formula from White's point of view unless stated; \"ply\" counts half-moves from 1. Ask a coach to focus on the critical moments and recurring patterns."
+}
