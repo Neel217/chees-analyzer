@@ -1,11 +1,11 @@
 # Chess Coach – Stockfish training & analysis platform
 
-[![CI](https://github.com/Neel217/chess-coach-analyzer/actions/workflows/ci.yml/badge.svg)](https://github.com/Neel217/chess-coach-analyzer/actions/workflows/ci.yml)
+[![CI](https://github.com/Neel217/chees-analyzer/actions/workflows/ci.yml/badge.svg)](https://github.com/Neel217/chees-analyzer/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 ![Node](https://img.shields.io/badge/node-%E2%89%A520.19-339933)
 ![React 19](https://img.shields.io/badge/React-19-61dafb)
 
-**[Live demo](https://neel217.github.io/chess-coach-analyzer/)** (single-threaded engine on GitHub Pages) · [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md)
+**[Live demo](https://neel217.github.io/chees-analyzer/)** (single-threaded engine on GitHub Pages) · [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md)
 
 A chess.com-style game review **and** training platform that runs **Stockfish in your browser** (WebAssembly, in Web Workers).
 It grades every move, explains it like a coach, shows opening theory, turns your mistakes into spaced-repetition puzzles,
@@ -111,8 +111,8 @@ and an error boundary shows a friendly "Reload" page if a page fails to load (e.
 Requires **Node.js 20.19+ or 22.12+**.
 
 ```bash
-git clone https://github.com/Neel217/chess-coach-analyzer.git
-cd chess-coach-analyzer
+git clone https://github.com/Neel217/chees-analyzer.git
+cd chees-analyzer
 npm install          # also copies the Stockfish WASM builds into public/engine/<version>/
 npm run build        # bundles the front-end into dist/
 npm start            # http://localhost:3000

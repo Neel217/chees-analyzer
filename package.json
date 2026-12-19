@@ -1,17 +1,17 @@
 {
-  "name": "chess-coach-analyzer",
+  "name": "chees-analyzer",
   "version": "2.0.0",
   "private": true,
   "description": "Stockfish-powered chess training platform (React, hash-routed pages): game review, talking coach, openings, tactics, strategy, spaced-repetition training and bots.",
   "license": "MIT",
   "author": "Neel217 (https://github.com/Neel217)",
-  "homepage": "https://github.com/Neel217/chess-coach-analyzer#readme",
+  "homepage": "https://github.com/Neel217/chees-analyzer#readme",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Neel217/chess-coach-analyzer.git"
+    "url": "git+https://github.com/Neel217/chees-analyzer.git"
   },
   "bugs": {
-    "url": "https://github.com/Neel217/chess-coach-analyzer/issues"
+    "url": "https://github.com/Neel217/chees-analyzer/issues"
   },
   "keywords": [
     "chess",
