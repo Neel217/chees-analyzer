@@ -1,5 +1,5 @@
 # ---- build: install everything, bundle the front-end, copy the engine
-FROM node:22-alpine AS build
+FROM node:25-alpine AS build
 WORKDIR /app
 COPY package.json package-lock.json ./
 COPY scripts ./scripts
@@ -8,7 +8,7 @@ COPY . .
 RUN npm run build && npm prune --omit=dev
 
 # ---- runtime: only the server, its production deps and the built front-end
-FROM node:22-alpine
+FROM node:25-alpine
 ENV NODE_ENV=production PORT=3000
 WORKDIR /app
 COPY --from=build /app/package.json ./
